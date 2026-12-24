@@ -1,3 +1,12 @@
+> [!NOTE]
+> **ARCHIVED (December 2026): kept for reference only.**
+>
+> **What it was:** A fork of an MCP server for Mem0 long-term memory, changed to use Qdrant instead of Supabase.
+>
+> **Replaced by:** No direct replacement; no longer in use.
+>
+> **Worth reusing:** The Qdrant configuration for Mem0.
+
 <h1 align="center">MCP-Mem0: Long-Term Memory for AI Agents</h1>
 
 <p align="center">
